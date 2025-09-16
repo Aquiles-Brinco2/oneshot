@@ -36,7 +36,6 @@ public class Player_Move : MonoBehaviour
     private Alteruna.Avatar _avatar;
     private Vector3 cameraLocalPosition;
 
-    // Variables para el dash
     private bool isDashing = false;
     private float dashTimeRemaining = 0f;
     private float dashCooldownRemaining = 0f;
